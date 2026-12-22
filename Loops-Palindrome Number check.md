@@ -16,7 +16,7 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-'''
+```
 n = int(input("Enter a number: "))
 temp = n
 rev = 0
@@ -30,7 +30,7 @@ if temp == rev:
     print("Palindrome")
 else:
     print("Not Palindrome")
-'''    
+``` 
 ## Output
 121
 Palindrome
